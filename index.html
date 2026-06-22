@@ -11,7 +11,7 @@
   --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
   --ink: #1a1a1a; --ink-mid: #444; --ink-soft: #888;
   --paper: #faf8f4; --warm: #f2ede4;
-  --accent: #d94a38; --accent-soft: #fdf0ee;
+  --primary: #1a6b5a; --primary-soft: #e6f4f1;
   --teal: #1a6b5a; --teal-soft: #e6f4f1;
   --amber-soft: #fdf4e3; --amber: #c17f24;
   --border: #e2dcd3;
@@ -33,7 +33,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 #cover::after{content:'';position:absolute;bottom:-40px;left:20%;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,255,255,0.03);pointer-events:none}
 .cover-eyebrow{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:18px}
 .cover-name{font-family:var(--serif);font-size:52px;line-height:1.0;margin-bottom:14px;font-weight:400}
-.cover-name em{color:var(--accent);font-style:italic}
+.cover-name em{color:var(--primary);font-style:italic}
 .cover-sub{font-size:14px;color:rgba(255,255,255,0.45);line-height:1.7;margin-bottom:28px;max-width:300px}
 .cover-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:28px}
 .cpill{font-size:11px;padding:4px 11px;border-radius:20px;border:1px solid rgba(255,255,255,0.14);color:rgba(255,255,255,0.55)}
@@ -42,67 +42,61 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 
 /* SECTION STRUCTURE */
 .sec-anchor{display:block}
-.ph{padding:28px 20px 16px;border-bottom:1px solid var(--border);background:var(--paper)}
-.ph-eye{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.ph{padding:28px 20px 16px;border-bottom:none;background:var(--paper)}
+.ph-eye{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--primary);margin-bottom:6px}
 .ph-title{font-family:var(--serif);font-size:28px;font-weight:400;line-height:1.15;color:var(--ink)}
 .cx{padding:18px 16px;max-width:720px;margin:0 auto}
 
 /* CARDS */
-.card{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:12px}
-.card.hi{border-color:var(--accent);border-width:2px}
-.card.hi-teal{border-color:var(--teal);border-width:2px}
-.ch{padding:13px 15px;background:var(--warm);border-bottom:1px solid var(--border)}
-.ch.acc{background:var(--accent-soft)}
-.ch.teal{background:var(--teal-soft)}
+.card{background:#fff;border:none;border-radius:12px;overflow:hidden;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+.card.hi{border:none}
+.card.hi-teal{border:none}
+.ch{padding:14px 16px;background:var(--warm);border-bottom:none}
+.ch.acc{background:var(--primary-soft)}
+.ch.teal{background:var(--primary-soft)}
 .ch.info{background:var(--info-soft)}
 .ch.amber{background:var(--amber-soft)}
 .ch.dark{background:#1a1a1a}
 .ct{font-weight:500;font-size:14px;line-height:1.4}
-.ch.acc .ct{color:var(--accent)}
-.ch.teal .ct{color:var(--teal)}
+.ch.acc .ct{color:var(--primary)}
+.ch.teal .ct{color:var(--primary)}
 .ch.info .ct{color:var(--info)}
 .ch.amber .ct{color:var(--amber)}
 .ch.dark .ct{color:#fff}
 .cm{font-size:11px;color:var(--ink-soft);margin-top:3px}
 .ch.dark .cm{color:rgba(255,255,255,0.4)}
-.cb{padding:13px 15px;font-size:13.5px;color:var(--ink-mid);line-height:1.8}
+.cb{padding:14px 16px;font-size:13.5px;color:var(--ink-mid);line-height:1.8}
 
 /* ALERTS */
 .al{border-radius:10px;padding:12px 14px;margin-bottom:11px;font-size:13.5px;line-height:1.7}
-.al.d{background:var(--accent-soft);border-left:3px solid var(--accent);color:#7a1a14}
+.al.d{background:var(--primary-soft);border-left:3px solid var(--primary);color:#0d3d30}
 .al.w{background:var(--amber-soft);border-left:3px solid var(--amber);color:#5a3a0a}
-.al.ok{background:var(--teal-soft);border-left:3px solid var(--teal);color:#0d3d30}
+.al.ok{background:var(--primary-soft);border-left:3px solid var(--primary);color:#0d3d30}
 .al.i{background:var(--info-soft);border-left:3px solid var(--info);color:#1a3a8a}
 .al b,.al strong{font-weight:600}
 
 /* NOTES */
-.nt{border-radius:8px;padding:9px 11px;margin-top:10px;font-size:12.5px;line-height:1.65}
-.nt.d{background:var(--accent-soft);color:#7a1a14}
-.nt.w{background:var(--amber-soft);color:#5a3a0a}
-.nt.ok{background:var(--teal-soft);color:#0d3d30}
-.nt.i{background:var(--info-soft);color:#1a3a8a}
+.nt{border-radius:8px;padding:10px 12px;margin-top:10px;font-size:12.5px;line-height:1.65;background:var(--primary-soft);color:#0d3d30;border-left:3px solid var(--primary)}
 
 /* BADGES */
 .bx{display:inline-block;font-size:9.5px;font-weight:600;padding:2px 7px;border-radius:20px;margin-left:4px;vertical-align:middle}
-.bx.d{background:var(--accent);color:#fff}
-.bx.ok{background:var(--teal);color:#fff}
+.bx.ok{background:var(--primary);color:#fff}
 .bx.i{background:var(--info);color:#fff}
 .bx.w{background:var(--amber);color:#fff}
 .bx.new{background:#1a1a1a;color:#fff}
 
 /* STATS GRID */
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:none;border-radius:12px;overflow:hidden;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
 .stats.three{grid-template-columns:1fr 1fr 1fr}
 .st{background:var(--paper);padding:14px 12px}
 .stl{font-size:10px;color:var(--ink-soft);letter-spacing:0.03em;margin-bottom:3px}
 .stv{font-family:var(--serif);font-size:21px;color:var(--ink);line-height:1}
 .stu{font-size:10px;color:var(--ink-soft);margin-top:2px}
-.st.acc{background:var(--accent-soft)}.st.acc .stv{color:var(--accent)}
-.st.tl{background:var(--teal-soft)}.st.tl .stv{color:var(--teal)}
+.st.tl{background:var(--primary-soft)}.st.tl .stv{color:var(--primary)}
 .st.wn{background:var(--amber-soft)}.st.wn .stv{color:var(--amber)}
 
 /* TABLE ROWS */
-.tr{border-bottom:1px solid var(--border);padding:13px 15px}
+.tr{border-bottom:1px solid var(--border);padding:13px 16px}
 .tr:last-child{border-bottom:none}
 .trm{font-size:10px;font-weight:600;color:var(--ink-soft);letter-spacing:0.04em;text-transform:uppercase;margin-bottom:3px}
 .trv{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:3px}
@@ -112,7 +106,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .macro-bar{margin:14px 0 6px}
 .macro-bar-label{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);margin-bottom:5px}
 .macro-bar-track{height:6px;background:var(--border);border-radius:10px;overflow:hidden;display:flex;gap:2px}
-.mb-p{background:#1a6b5a;height:100%;border-radius:10px}
+.mb-p{background:var(--primary);height:100%;border-radius:10px}
 .mb-c{background:#1d56c4;height:100%;border-radius:10px}
 .mb-f{background:#c17f24;height:100%;border-radius:10px}
 .macro-legend{display:flex;gap:12px;margin-top:6px;flex-wrap:wrap}
@@ -120,29 +114,29 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .ml-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
 
 /* MEAL OPTIONS */
-.meal-opts{display:grid;gap:10px;margin-bottom:12px}
-.meal-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 14px;cursor:pointer;transition:all 0.2s}
-.meal-card:hover{border-color:var(--accent);background:var(--accent-soft)}
-.meal-card.active{border-color:var(--accent);border-width:2px;background:var(--accent-soft)}
+.meal-opts{display:grid;gap:8px;margin-bottom:12px}
+.meal-card{background:var(--paper);border:none;border-radius:10px;padding:12px 14px;cursor:pointer;transition:all 0.2s}
+.meal-card:hover{background:var(--primary-soft)}
+.meal-card.active{background:var(--primary-soft)}
 .meal-opt-title{font-weight:600;font-size:13px;color:var(--ink);margin-bottom:4px}
 .meal-opt-desc{font-size:12px;color:var(--ink-mid);line-height:1.5;margin-bottom:6px}
 .meal-opt-macro{font-size:10px;color:var(--ink-soft);font-family:'Courier New', monospace}
-.meal-opt-badge{display:inline-block;font-size:9px;background:var(--accent);color:#fff;padding:2px 8px;border-radius:20px;margin-top:6px}
+.meal-opt-badge{display:inline-block;font-size:9px;background:var(--primary);color:#fff;padding:2px 8px;border-radius:20px;margin-top:6px}
 
 /* DAY TOGGLE */
-.day-toggle-wrap{display:flex;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:14px}
-.day-toggle-btn{flex:1;padding:10px;text-align:center;font-size:12px;font-weight:500;cursor:pointer;background:var(--paper);color:var(--ink-soft);border:none;font-family:var(--sans);transition:all 0.2s}
-.day-toggle-btn.active{background:var(--ink);color:#fff}
+.day-toggle-wrap{display:flex;gap:0;border:none;border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--paper);box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+.day-toggle-btn{flex:1;padding:10px;text-align:center;font-size:12px;font-weight:500;cursor:pointer;background:transparent;color:var(--ink-soft);border:none;font-family:var(--sans);transition:all 0.2s}
+.day-toggle-btn.active{background:var(--primary);color:#fff}
 .diet-variant{display:none}
 .diet-variant.active{display:block}
 
 /* SECTION DIVIDERS */
-.div{height:1px;background:var(--border);margin:22px 0 0}
-.slbl{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
-.stit{font-family:var(--serif);font-size:22px;font-weight:400;line-height:1.2;margin-bottom:13px}
+.div{height:1px;background:var(--border);margin:24px 0 0}
+.slbl{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--primary);margin-bottom:8px;font-weight:600}
+.stit{font-family:var(--serif);font-size:22px;font-weight:400;line-height:1.2;margin-bottom:14px}
 
 /* WORKOUT */
-.week-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:16px}
+.week-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border:none;border-radius:12px;overflow:hidden;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
 .wday{background:var(--paper);padding:12px 4px;text-align:center}
 .wday.gym{background:#1a1a1a}
 .wday.rest{background:var(--warm)}
@@ -154,10 +148,10 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .wday.rest .wd-label{color:var(--ink-soft)}
 
 /* EXERCISE ROWS */
-.ex-row{border-bottom:1px solid var(--border);padding:11px 15px;display:flex;gap:12px;align-items:flex-start}
-.ex-row:last-child{border-bottom:none}
+.ex-row{border-bottom:none;padding:11px 16px;display:flex;gap:12px;align-items:flex-start;background:#fff}
+.ex-row:last-child{border-bottom:none;background:#fff}
 .ex-n{width:22px;height:22px;border-radius:6px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:11px;font-weight:600;color:var(--ink-soft);flex-shrink:0;margin-top:2px}
-.ex-row.core .ex-n{background:var(--teal-soft);color:var(--teal)}
+.ex-row.core .ex-n{background:var(--primary-soft);color:var(--primary)}
 .ex-name{font-size:13.5px;font-weight:500;color:var(--ink);margin-bottom:2px}
 .ex-sets{font-size:12px;color:var(--ink-soft)}
 
@@ -168,12 +162,12 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 /* NOTES TAB */
 .notes-content{display:none}
 .notes-content.active{display:block}
-.note-section{margin-bottom:22px}
-.note-title{font-weight:700;color:var(--accent);margin-bottom:10px;font-size:15px}
-.note-text{font-size:12.5px;color:var(--ink-mid);line-height:1.8;margin-bottom:8px}
+.note-section{margin-bottom:24px}
+.note-title{font-weight:700;color:var(--primary);margin-bottom:12px;font-size:16px;letter-spacing:0.02em}
+.note-text{font-size:13px;color:var(--ink-mid);line-height:1.8;margin-bottom:10px}
 .note-list{list-style:none;padding:0;margin:0}
-.note-list li{padding:6px 0;padding-left:20px;position:relative;font-size:12.5px;color:var(--ink-mid);line-height:1.7}
-.note-list li::before{content:'▸';position:absolute;left:0;color:var(--accent)}
+.note-list li{padding:8px 0;padding-left:20px;position:relative;font-size:13px;color:var(--ink-mid);line-height:1.7}
+.note-list li::before{content:'▸';position:absolute;left:0;color:var(--primary);font-weight:600}
 
 @media (max-width: 500px) {
   .cx { padding: 16px 12px; }
@@ -187,7 +181,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="cover">
   <div class="cover-eyebrow">PCOS Fat Loss + Energy Plan</div>
   <div class="cover-name">Archita<br><em>Das</em></div>
-  <div class="cover-sub">South Indian meals · Building the 3-meal habit · Beginner-friendly workouts · Sleep & stress first.</div>
+  <div class="cover-sub">PG meals · 3 meals daily · Beginner-friendly workouts · Sleep first, everything else follows.</div>
   <div class="cover-pills">
     <span class="cpill">21 yrs · 163 cm</span>
     <span class="cpill">86 kg</span>
@@ -218,7 +212,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
     <div>
       <div class="tr"><div class="trm">Calorie Target</div><div class="trv">1,550 kcal daily</div><div class="trd">TDEE ~2,000 kcal (86kg × 1.45 for sedentary). ~450 kcal deficit is sustainable for PCOS without crashing your already-low appetite. Slow burn beats fast burn for hormonal health.</div></div>
       <div class="tr"><div class="trm">Protein ↑</div><div class="trv">105g (28% of calories)</div><div class="trd">Higher protein stabilises blood sugar, reduces hunger, and helps preserve muscle on a deficit. With PCOS, protein is your hormone-balancing lever.</div></div>
-      <div class="tr"><div class="trm">Carbs — Low GI</div><div class="trv">170g (44% of calories)</div><div class="trd">Not cutting carbs — just choosing low-glycemic sources. Idli, dosa, dal, veggies. Your South Indian diet is naturally PCOS-friendly if we pick the right carbs.</div></div>
+      <div class="tr"><div class="trm">Carbs — Low GI</div><div class="trv">170g (44% of calories)</div><div class="trd">Not cutting carbs — just choosing low-glycemic sources. Idli, dosa, dal, veggies. Your PG food is naturally PCOS-friendly if we pick the right carbs.</div></div>
       <div class="tr"><div class="trm">Meal Timing</div><div class="trv">3 meals at set times</div><div class="trd">PCOS thrives on consistency and predictability. Eating at irregular times worsens insulin resistance. 3 meals = hormonal stability, not calorie restriction.</div></div>
       <div class="tr"><div class="trm">Hydration</div><div class="trv">3L water daily</div><div class="trd">Current 1-2L is LOW. 3L helps insulin sensitivity, reduces water retention (common in PCOS), boosts energy, and aids digestion.</div></div>
     </div>
@@ -238,7 +232,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="mb-f" style="width:26%"></div>
     </div>
     <div class="macro-legend">
-      <div class="ml-item"><div class="ml-dot" style="background:#1a6b5a"></div>Protein 105g · 27%</div>
+      <div class="ml-item"><div class="ml-dot" style="background:var(--primary)"></div>Protein 105g · 27%</div>
       <div class="ml-item"><div class="ml-dot" style="background:#1d56c4"></div>Carbs 170g · 44%</div>
       <div class="ml-item"><div class="ml-dot" style="background:#c17f24"></div>Fat 45g · 26%</div>
     </div>
@@ -247,31 +241,27 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
   <div class="div"></div>
 
   <div class="slbl">Critical Habits — Build These First</div>
-  <div class="stit">Not an emergency<br>diet. A lifestyle<br>reset.</div>
+  <div class="stit">Not an emergency diet.<br>A lifestyle reset.</div>
 
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">1 — Sleep 7 hours, non-negotiable</div></div>
+  <div class="card">
+    <div class="ch teal"><div class="ct">1 — Sleep 7 hours, non-negotiable</div></div>
     <div class="cb">No amount of diet perfection fixes a body in cortisol overdrive. Set a bedtime alarm. 10 PM bed = 5 AM wake ideal. Consistent sleep > everything else.</div>
   </div>
 
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">2 — 3 meals at fixed times</div></div>
+  <div class="card">
+    <div class="ch teal"><div class="ct">2 — 3 meals at fixed times</div></div>
     <div class="cb">Breakfast 8–9 AM · Lunch 1–2 PM · Dinner 7–8 PM. This consistency regulates insulin far more than calorie counting. Your PCOS responds to routine.</div>
   </div>
 
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">3 — 3L water daily</div></div>
+  <div class="card">
+    <div class="ch teal"><div class="ct">3 — 3L water daily</div></div>
     <div class="cb">Drink 750ml with/after each meal + 500ml between meals. Use a bottle marked with time targets. PCOS + high stress + desk job = dehydration compounds everything.</div>
   </div>
 
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">4 — Move gently, not intensely</div></div>
-    <div class="cb">Yoga + walks > gym bunny intensity. PCOS is sensitive to extreme exercise stress when sleep-deprived. Consistency beats intensity for you right now.</div>
+  <div class="card">
+    <div class="ch teal"><div class="ct">4 — Move gently, not intensely</div></div>
+    <div class="cb">Bodyweight workouts + walks > gym bunny intensity. PCOS is sensitive to extreme exercise stress when sleep-deprived. Consistency beats intensity for you right now.</div>
   </div>
-
-  <div class="div"></div>
-
-  <div class="al ok"><strong>✓ Budget note:</strong> Estimated meal cost ₹80–120 per meal. Well within your ₹3–5k budget for ~14–16 meals. South Indian PG food is naturally affordable and PCOS-friendly.</div>
 
 </div>
 
@@ -279,11 +269,11 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="diet" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Nutrition</div>
-  <div class="ph-title">Your daily meals.<br>South Indian focus.</div>
+  <div class="ph-title">Your daily meals.</div>
 </div>
 <div class="cx">
 
-  <div class="al i"><strong>📋 How this works:</strong> Each meal slot has 5 options to choose from. Pick one each day based on what's available at your PG or nearby. Goal: repeat meals you like (builds habit), rotate others (prevents boredom). Your appetite is low — eat slowly, eat all of it.</div>
+  <div class="al i"><strong>📋 How this works:</strong> Pick one option from each meal slot. Most meals are what you get in your PG or nearby. Some have alternatives if you want variety. Goal: eat the same meals you love, add protein always.</div>
 
   <div class="day-toggle-wrap">
     <button class="day-toggle-btn active" onclick="showDiet('day', this)">Daily Plan</button>
@@ -294,139 +284,135 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
   <div class="diet-variant active" id="diet-day">
 
     <!-- BREAKFAST -->
-    <div class="card hi">
-      <div class="ch acc"><div class="ct">Breakfast</div><div class="cm">~320 kcal · P 20g · C 35g · F 9g · 8:00–9:00 AM</div></div>
+    <div class="card">
+      <div class="ch teal"><div class="ct">Breakfast</div><div class="cm">~350 kcal · P 25g · 8:00–9:00 AM</div></div>
       <div class="meal-opts">
         <div class="meal-card active">
-          <div class="meal-opt-title">1. Idli + Sambar + Curd</div>
-          <div class="meal-opt-desc">2 soft idlis, 1 cup sambar (with chickpeas & vegetables), ½ bowl curd with salt</div>
-          <div class="meal-opt-macro">~320 kcal · P 18g · Fiber-rich · Low GI</div>
-          <div class="meal-opt-badge">🌟 Most PCOS-Friendly</div>
+          <div class="meal-opt-title">Monday: Upma + 2 Eggs</div>
+          <div class="meal-opt-desc">1 cup semolina upma (with vegetables), 2 eggs (boiled, scrambled, or omelet)</div>
+          <div class="meal-opt-macro">~350 kcal · P 26g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">2. Dosa + Coconut Chutney</div>
-          <div class="meal-opt-desc">1 soft dosa, ½ cup coconut chutney, 1 sambar cup on the side. Add 1 boiled egg white inside if appetite allows.</div>
-          <div class="meal-opt-macro">~310 kcal · P 16g · Satisfying · Lower fiber</div>
+          <div class="meal-opt-title">Tuesday: Idli + Sambar + 2 Eggs</div>
+          <div class="meal-opt-desc">2 idlis, 1 cup sambar, 2 eggs on the side</div>
+          <div class="meal-opt-macro">~345 kcal · P 25g</div>
+          <div class="meal-opt-badge">High Protein</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">3. Upma + Curd</div>
-          <div class="meal-opt-desc">1 cup semolina upma (made with vegetables — carrot, peas, onion), small bowl curd on the side</div>
-          <div class="meal-opt-macro">~305 kcal · P 14g · Quick to digest</div>
+          <div class="meal-opt-title">Wednesday: Sevaiyya + 2 Eggs</div>
+          <div class="meal-opt-desc">Rice noodles sevaiyya with veggies, 2 eggs (boiled or scrambled)</div>
+          <div class="meal-opt-macro">~348 kcal · P 24g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">4. Puttu + Vegetable Curry</div>
-          <div class="meal-opt-desc">2–3 rice cake sticks (puttu), ½ cup sambar or mild vegetable curry. Drink water alongside.</div>
-          <div class="meal-opt-macro">~315 kcal · P 12g · Light on stomach</div>
+          <div class="meal-opt-title">Thursday: Dosa + Sambar + 2 Eggs</div>
+          <div class="meal-opt-desc">1 soft dosa, 1 cup sambar, 2 eggs on the side</div>
+          <div class="meal-opt-macro">~350 kcal · P 26g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">5. Appam + Chickpea Curry</div>
-          <div class="meal-opt-desc">2 soft appams (if available), ½ cup light chickpea curry (no cream), sprinkle turmeric.</div>
-          <div class="meal-opt-macro">~318 kcal · P 11g · Soft texture · Good for low appetite</div>
+          <div class="meal-opt-title">Friday: Poha + 2 Eggs</div>
+          <div class="meal-opt-desc">1 cup flattened rice (poha) with peas & veggies, 2 eggs</div>
+          <div class="meal-opt-macro">~345 kcal · P 25g</div>
         </div>
       </div>
-      <div class="nt d">Eat slowly. Your appetite is low — take 20 min to finish breakfast. This signals satiety properly.</div>
     </div>
 
     <!-- LUNCH -->
-    <div class="card hi">
-      <div class="ch acc"><div class="ct">Lunch</div><div class="cm">~520 kcal · P 35g · C 55g · F 14g · 1:00–2:00 PM</div></div>
+    <div class="card">
+      <div class="ch teal"><div class="ct">Lunch</div><div class="cm">~520 kcal · P 35g · 1:00–2:00 PM</div></div>
       <div class="meal-opts">
         <div class="meal-card active">
-          <div class="meal-opt-title">1. Rice + Dal + Vegetable Curry</div>
-          <div class="meal-opt-desc">1 cup cooked rice, 1 cup sambar (moong or masoor dal), 1 small bowl mixed veg curry with coconut. Squeeze lemon.</div>
-          <div class="meal-opt-macro">~510 kcal · P 32g · Familiar & balanced</div>
-          <div class="meal-opt-badge">Standard PG Lunch</div>
+          <div class="meal-opt-title">1. Chickpea Rajma Salad Bowl + Curd</div>
+          <div class="meal-opt-desc">Large salad: chickpeas, rajma, spinach, fresh veggies, ½ cup curd. Squeeze lemon.</div>
+          <div class="meal-opt-macro">~510 kcal · P 38g</div>
+          <div class="meal-opt-badge">✓ Your Favorite</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">2. Roti + Dal Makhani (Light) + Salad</div>
-          <div class="meal-opt-desc">2 rotis, ¾ cup dal (tomato-based, no cream), fresh cucumber-tomato salad with lemon.</div>
-          <div class="meal-opt-macro">~495 kcal · P 38g · Higher protein</div>
+          <div class="meal-opt-title">2. California Rice Bowl + Paneer (or Tofu)</div>
+          <div class="meal-opt-desc">Cilantro rice, spinach, capsicum, tomatoes, corn, 100g paneer (or 120g tofu)</div>
+          <div class="meal-opt-macro">~515 kcal · P 35g paneer | 36g tofu</div>
+          <div class="meal-opt-badge">✓ Your Favorite</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">3. Dosa with Palak Curry + Curd</div>
-          <div class="meal-opt-desc">2 dosas, ½ cup palak (spinach) curry with chickpeas, ½ bowl curd. No chutney excess — 2 tbsp only.</div>
-          <div class="meal-opt-macro">~515 kcal · P 36g · Iron-rich with palak</div>
+          <div class="meal-opt-title">3. Rice + Dal + Vegetable Curry</div>
+          <div class="meal-opt-desc">1 cup rice, 1 cup sambar (dal), 1 bowl mixed veg curry. Squeeze lemon.</div>
+          <div class="meal-opt-macro">~510 kcal · P 32g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">4. Vegetable Pulao + Raita + Pappad</div>
-          <div class="meal-opt-desc">1 cup veg pulao (with peas, carrots, paneer dice if affordable), ½ cup plain raita, 1 pappad fried in minimal oil.</div>
-          <div class="meal-opt-macro">~520 kcal · P 33g · Warming & complete</div>
+          <div class="meal-opt-title">4. Roti + Dal + Spinach Curry</div>
+          <div class="meal-opt-desc">2 rotis, ¾ cup thick dal, spinach curry with paneer (or tofu) cubes</div>
+          <div class="meal-opt-macro">~495 kcal · P 38g paneer | 39g tofu</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">5. Idiyappam + Sambar + Paneer Curry</div>
-          <div class="meal-opt-desc">3–4 coils idiyappam (rice noodles), 1 cup sambar, 100g paneer in light curry on the side.</div>
-          <div class="meal-opt-macro">~525 kcal · P 37g · Very satisfying</div>
+          <div class="meal-opt-title">5. Idiyappam + Sambar + Paneer/Tofu Curry</div>
+          <div class="meal-opt-desc">3–4 coils idiyappam, 1 cup sambar, 100g paneer (or 120g tofu) in curry</div>
+          <div class="meal-opt-macro">~525 kcal · P 37g paneer | 38g tofu</div>
         </div>
       </div>
-      <div class="nt ok">After lunch: 10–15 minute walk. Helps with digestion and blood sugar stability. Even around your PG/office hallway counts.</div>
     </div>
 
     <!-- EVENING SNACK -->
-    <div class="card hi">
-      <div class="ch acc"><div class="ct">Evening Snack (4:00–5:00 PM)</div><div class="cm">~150 kcal · P 10g · C 15g · F 4g</div></div>
+    <div class="card">
+      <div class="ch teal"><div class="ct">Evening Snack</div><div class="cm">~150 kcal · P 10g · 4:00–5:00 PM</div></div>
       <div class="meal-opts">
         <div class="meal-card active">
           <div class="meal-opt-title">1. Roasted Chana + Green Tea</div>
-          <div class="meal-opt-desc">Handful (30g) roasted chickpeas, 1 cup green tea (no sugar). Chew slowly.</div>
-          <div class="meal-opt-macro">~140 kcal · P 9g · Portable</div>
-          <div class="meal-opt-badge">Budget-Friendly</div>
+          <div class="meal-opt-desc">Handful (30g) roasted chickpeas, 1 cup green tea (no sugar)</div>
+          <div class="meal-opt-macro">~140 kcal · P 9g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">2. Curd + Granola (Light)</div>
-          <div class="meal-opt-desc">½ cup plain curd (no sugar), 2 tbsp homemade granola or cereal. Add a pinch of jeera.</div>
-          <div class="meal-opt-macro">~145 kcal · P 11g · Probiotic</div>
+          <div class="meal-opt-title">2. Curd + Granola</div>
+          <div class="meal-opt-desc">½ cup plain curd (no sugar), 2 tbsp granola. Add jeera.</div>
+          <div class="meal-opt-macro">~145 kcal · P 11g</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">3. Roasted Murmura (Puffed Rice) with Salt</div>
-          <div class="meal-opt-desc">1 small cup murmura (puffed rice), seasoned with black salt & dry chaat masala. Airy and fills stomach.</div>
-          <div class="meal-opt-macro">~135 kcal · P 6g · Very low cost</div>
+          <div class="meal-opt-title">3. Roasted Tofu (or Tempeh)</div>
+          <div class="meal-opt-desc">80g marinated tofu cubes, roasted crispy. OR 70g tempeh, pan-fried with minimal oil</div>
+          <div class="meal-opt-macro">~145 kcal · P 16g tofu | 14g tempeh</div>
         </div>
         <div class="meal-card">
           <div class="meal-opt-title">4. Dates + Almonds</div>
-          <div class="meal-opt-desc">2 small dates + 5 almonds, 1 cup black coffee (no sugar). Natural sweetness + healthy fat.</div>
-          <div class="meal-opt-macro">~155 kcal · P 7g · Energy boost</div>
+          <div class="meal-opt-desc">2 small dates + 5 almonds, 1 cup black tea (no sugar)</div>
+          <div class="meal-opt-macro">~155 kcal · P 7g</div>
         </div>
         <div class="meal-card">
           <div class="meal-opt-title">5. Buttermilk + Roasted Cumin</div>
-          <div class="meal-opt-desc">1 cup buttermilk (salted, with roasted cumin). Refreshing, aids digestion, cooling in summer.</div>
-          <div class="meal-opt-macro">~130 kcal · P 8g · Hydrating</div>
+          <div class="meal-opt-desc">1 cup buttermilk (salted, with roasted cumin)</div>
+          <div class="meal-opt-macro">~130 kcal · P 8g</div>
         </div>
       </div>
-      <div class="nt ok">This snack bridges the 4-hour gap between lunch and dinner. Prevents hunger-driven overeating at dinner.</div>
     </div>
 
     <!-- DINNER -->
-    <div class="card hi">
-      <div class="ch acc"><div class="ct">Dinner</div><div class="cm">~560 kcal · P 40g · C 65g · F 10g · 7:30–8:30 PM</div></div>
+    <div class="card">
+      <div class="ch teal"><div class="ct">Dinner</div><div class="cm">~560 kcal · P 40g · 7:30–8:30 PM</div></div>
       <div class="meal-opts">
         <div class="meal-card active">
-          <div class="meal-opt-title">1. Rice + Chicken Curry (Light) + Veggies</div>
-          <div class="meal-opt-desc">1 cup rice, 150g boiled chicken (in mild onion-tomato sauce, no cream), 1 bowl mixed steamed veggies</div>
-          <div class="meal-opt-macro">~555 kcal · P 42g · Protein powerhouse</div>
-          <div class="meal-opt-badge">Highest Protein</div>
+          <div class="meal-opt-title">1. Rice + Paneer Curry (or Tofu) + Veggies</div>
+          <div class="meal-opt-desc">1 cup rice, 150g paneer (or 180g tofu) in mild onion-tomato sauce, 1 bowl steamed veggies</div>
+          <div class="meal-opt-macro">~560 kcal · P 40g paneer | 41g tofu</div>
+          <div class="meal-opt-badge">High Protein</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">2. Dal with Rotis + Vegetable Curry</div>
-          <div class="meal-opt-desc">2 rotis (wheat), 1 cup thick dal (moong or masoor), ½ bowl mixed veg curry with light oil</div>
-          <div class="meal-opt-macro">~545 kcal · P 38g · Vegetarian staple</div>
+          <div class="meal-opt-title">2. Dal with Rotis + Paneer/Tofu Curry</div>
+          <div class="meal-opt-desc">2 rotis, 1 cup thick dal (moong or masoor), 100g paneer (or 120g tofu) in curry</div>
+          <div class="meal-opt-macro">~545 kcal · P 40g paneer | 41g tofu</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">3. Idli + Sambar + Paneer Curry</div>
-          <div class="meal-opt-desc">3 idlis, 1.5 cups sambar, 100g paneer in light curry (tomato-based, minimal oil)</div>
-          <div class="meal-opt-macro">~560 kcal · P 38g · Soft & filling</div>
+          <div class="meal-opt-title">3. Idli + Sambar + Paneer/Tofu Curry</div>
+          <div class="meal-opt-desc">3 idlis, 1.5 cups sambar, 100g paneer (or 120g tofu) in light curry</div>
+          <div class="meal-opt-macro">~560 kcal · P 38g paneer | 39g tofu</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">4. Pesarattu (Moong Dosa) + Chutney + Curd</div>
-          <div class="meal-opt-desc">2 pesarattu dosas (high-protein, green mung version), ¼ cup peanut chutney, ½ bowl curd</div>
-          <div class="meal-opt-macro">~550 kcal · P 40g · Ultra-high protein</div>
+          <div class="meal-opt-title">4. Pesarattu (Moong Dosa) + Paneer/Tofu + Curd</div>
+          <div class="meal-opt-desc">2 pesarattu dosas (high-protein green mung), 80g paneer (or 100g tofu), ½ bowl curd</div>
+          <div class="meal-opt-macro">~550 kcal · P 42g paneer | 43g tofu</div>
         </div>
         <div class="meal-card">
-          <div class="meal-opt-title">5. Rice + Fish Curry (If Available)</div>
-          <div class="meal-opt-desc">1 cup rice, 150g fish (in coconut curry), 1 small bowl spinach curry</div>
-          <div class="meal-opt-macro">~560 kcal · P 41g · Omega-3 rich</div>
+          <div class="meal-opt-title">5. Rice + Tofu Curry (or Paneer) + Spinach</div>
+          <div class="meal-opt-desc">1 cup rice, 180g tofu (or 150g paneer) in coconut curry, 1 spinach curry bowl</div>
+          <div class="meal-opt-macro">~560 kcal · P 41g tofu | 40g paneer</div>
         </div>
       </div>
-      <div class="nt d">⚠️ No eating after 8:30 PM. 11–12 hour overnight fast helps your PCOS hormones. Drink water if thirsty at night.</div>
     </div>
 
   </div>
@@ -434,62 +420,40 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
   <!-- ── GUIDELINES ── -->
   <div class="diet-variant" id="diet-notes">
 
-    <div class="al ok"><strong>Your Food Reality Check</strong><br>You don't cook. You eat PG food. That's fine — most South Indian PG food is naturally aligned with PCOS nutrition. This plan works WITH what's available, not against it.</div>
+    <div class="al ok"><strong>Protein First Rule</strong><br>More protein = better for PCOS. Add paneer, tofu, or tempeh to every lunch and dinner. It stabilizes blood sugar, keeps you fuller longer, and speeds recovery.</div>
 
     <div class="card">
       <div class="ch teal"><div class="ct">PCOS Nutrition Principles</div></div>
       <div>
-        <div class="tr"><div class="trm">Protein At Every Meal</div><div class="trd">Aim for 25–40g at each main meal. Protein stabilizes blood sugar and reduces PCOS symptoms (acne, hair loss, mood). Dal, paneer, eggs (white), curd, chicken if available.</div></div>
+        <div class="tr"><div class="trm">Protein At Every Meal</div><div class="trd">Aim for 25–40g at each main meal. Protein stabilizes blood sugar and reduces PCOS symptoms (acne, hair loss, mood). Dal, paneer, tofu, tempeh, curd, eggs.</div></div>
         <div class="tr"><div class="trm">Low Glycemic Index Carbs Only</div><div class="trd">Idli, dosa, dal, rice (in portions), roti, vegetables. NO maida, sugar, white bread, pastries, juice, soft drinks.</div></div>
         <div class="tr"><div class="trm">Meal Timing Is Medicine</div><div class="trd">Breakfast at 8–9 AM. Lunch at 1–2 PM. Dinner at 7–8 PM. PCOS thrives on predictability. Irregular eating breaks your insulin cycle.</div></div>
         <div class="tr"><div class="trm">Hydration First, Everything Else Second</div><div class="trd">3L water daily (before your 2–3 cups of chai/coffee). Dehydration worsens PCOS bloating and fatigue.</div></div>
-        <div class="tr"><div class="trm">Fiber & Volume</div><div class="trd">Vegetables, dal, whole grains — these keep you full without calories. Add more sambar veggies, eat salads before meals.</div></div>
       </div>
     </div>
 
     <div class="div"></div>
 
-    <div class="slbl">Foods to embrace</div>
-    <div class="card hi-teal">
-      <div class="ch teal"><div class="ct">✓ Eat Daily · PCOS Healing Foods</div></div>
+    <div class="slbl">Foods to embrace daily</div>
+    <div class="card">
+      <div class="ch teal"><div class="ct">✓ PCOS Healing Foods</div></div>
       <div class="cb">
         · <strong>Dal (all types)</strong> — masoor, moong, chana, rajma. Cheapest protein, PCOS gold.<br>
-        · <strong>Curd</strong> — plain, no sugar. Probiotic, stabilizes gut + hormones.<br>
+        · <strong>Paneer</strong> — staple protein. High calcium, filling, works in any curry.<br>
+        · <strong>Tofu & Tempeh</strong> — budget-friendly plant proteins. Tofu is softer (easier to digest), tempeh is nuttier. Both cost less than paneer. Roast as snacks or curry.<br>
+        · <strong>Curd</strong> — plain, no sugar. Probiotic, stabilizes gut + hormones. Have it raw or with jeera/salt.<br>
         · <strong>Vegetables</strong> — especially spinach (palak), cabbage, carrots, onions, peppers, tomatoes.<br>
-        · <strong>Idli, Dosa, Pesarattu</strong> — fermented foods, easier digestion.<br>
-        · <strong>Egg white</strong> — boiled only (1–2 whites at breakfast if uric acid allows).<br>
-        · <strong>Paneer (in moderation)</strong> — use when sambar/dal not available. High protein.<br>
-        <div class="nt ok">Cost optimization: Dal + rice + vegetables = ₹40. Curd = ₹15. This is your protein base.</div>
+        · <strong>Idli, Dosa, Pesarattu</strong> — fermented foods, easier digestion, naturally high protein.<br>
+        <div class="nt">Cost optimization: Dal + rice + veggies = ₹40. Curd = ₹15. Tofu/tempeh = ₹30–40. This is your sustainable protein base.</div>
       </div>
     </div>
 
     <div class="card">
-      <div class="ch"><div class="ct" style="color:var(--accent)">Avoid Completely</div></div>
+      <div class="ch"><div class="ct" style="color:var(--ink)">Avoid Completely</div></div>
       <div class="cb">
-        White bread (maida) · Sugary chai/coffee · Packaged snacks & chips · Fried foods (excess oil) · Soft drinks & juice · Sweets & mithai · Fast food · Excess coconut chutney (limit to 2 tbsp) · Refined flour items
-        <div class="nt d">These spike insulin → worsen PCOS. One bite is fine occasionally; regular = sabotage.</div>
+        White bread (maida) · Sugary chai/coffee · Packaged snacks & chips · Fried foods (excess oil) · Soft drinks & juice · Sweets & mithai · Fast food · Excess coconut chutney · Refined flour items
       </div>
     </div>
-
-    <div class="div"></div>
-
-    <div class="slbl">Practical habits</div>
-    <div class="card">
-      <div class="ch teal"><div class="ct">Eating Slower = Eating Less</div></div>
-      <div class="cb">Your appetite is low. Use it. Eat each meal in 20–25 minutes. Chew thoroughly. This lets your brain register fullness before you overshoot calories. Slow eating also aids digestion and reduces bloating (common in PCOS).</div>
-    </div>
-
-    <div class="card">
-      <div class="ch teal"><div class="ct">Hydration Hack</div></div>
-      <div class="cb">Drink 750ml water with each meal. This fills your stomach, aids digestion, and naturally prevents overeating. Drink the first 250ml before eating, 500ml during/after.</div>
-    </div>
-
-    <div class="card">
-      <div class="ch teal"><div class="ct">Uric Acid Management</div></div>
-      <div class="cb">You had high uric acid before. Limit egg whites to 1–2 at breakfast, max 3–4 per week. Don't pair them with high-purine foods. Drink extra water on egg days. Dal, curd, paneer are safer protein sources.</div>
-    </div>
-
-    <div class="al w"><strong>💚 Appetite Note:</strong> Your low appetite is likely stress + high cortisol from poor sleep. As you fix sleep and add movement, appetite naturally rebounds. Don't force calories — eat till satisfied, not stuffed.</div>
 
   </div>
 
@@ -499,11 +463,11 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="workout" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Training</div>
-  <div class="ph-title">Your movement plan.<br>Beginner · Low stress.</div>
+  <div class="ph-title">Your movement plan.</div>
 </div>
 <div class="cx">
 
-  <div class="al i"><strong>💡 Mindset:</strong> You're not training to earn food. You're moving to feel better, sleep better, and stabilize PCOS hormones. Consistency beats intensity. 5 days/week of gentle movement beats 2 days of exhaustion.</div>
+  <div class="al i"><strong>💡 Mindset:</strong> You're not training to earn food. You're moving to feel better, sleep better, and stabilize PCOS hormones. Consistency beats intensity. 4 days/week of gentle strength beats exhaustion.</div>
 
   <div class="week-strip">
     <div class="wday gym"><div class="wd-name">Mon</div><div class="wd-icon">💪</div><div class="wd-label">Routine A</div></div>
@@ -513,12 +477,12 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
     <div class="wday gym"><div class="wd-name">Fri</div><div class="wd-icon">💪</div><div class="wd-label">Routine A</div></div>
   </div>
 
-  <div class="nt i">Sat–Sun: Complete rest. No training. Sleep in. Your recovery is more important than the workout. PCOS + poor sleep = prioritize rest over grinding.</div>
+  <div class="nt">Sat–Sun: Complete rest. Sleep in. Your recovery is more important than the workout. PCOS + poor sleep = prioritize rest over grinding.</div>
 
   <div class="div"></div>
 
   <div class="slbl">Routine A · Lower Body + Core · 35–40 min</div>
-  <div class="stit">Legs, glutes, &amp;<br>core strength.</div>
+  <div class="stit">Legs, glutes, & core.</div>
 
   <div class="card">
     <div class="ch dark"><div class="ct">Routine A — Bodyweight Lower Body + Core</div><div class="cm">All bodyweight · Rest 60–90s between sets</div></div>
@@ -533,48 +497,38 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Leg Raises (bent knees if needed)</div><div class="ex-sets">3 × 12 reps. Lower slowly, don't touch floor.</div></div></div>
       <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Bicycle Crunches</div><div class="ex-sets">3 × 15 reps. Slow, controlled movement.</div></div></div>
     </div>
-    <div class="cb" style="padding-top:8px"><strong>Form over reps:</strong> If you can only do 10 squats with perfect form, do 10. Don't sacrifice form for higher numbers.</div>
   </div>
 
   <div class="div"></div>
 
   <div class="slbl">Routine B · Upper Body + Core · 35–40 min</div>
-  <div class="stit">Push, pull, &amp;<br>core work.</div>
+  <div class="stit">Push, pull, & core.</div>
 
   <div class="card">
     <div class="ch dark"><div class="ct">Routine B — Bodyweight Upper Body + Core</div><div class="cm">All bodyweight · Rest 60–90s between sets</div></div>
     <div>
       <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Warm-up — Arm Circles + Cat-Cow</div><div class="ex-sets">2 min total</div></div></div>
-      <div class="ex-row"><div class="ex-n">1</div><div><div class="ex-name">Push-ups (Incline on Table if needed)</div><div class="ex-sets">3 × 8–12 reps. Hands on table, feet on ground. Lower until chest near table.</div></div></div>
-      <div class="ex-row"><div class="ex-n">2</div><div><div class="ex-name">Tricep Dips (on Chair or Bench)</div><div class="ex-sets">3 × 10–12 reps. Hands on edge, feet on ground. Lower body to 90° elbow bend.</div></div></div>
-      <div class="ex-row"><div class="ex-n">3</div><div><div class="ex-name">Pike Push-ups</div><div class="ex-sets">3 × 8–10 reps. Downward dog position, bend elbows. Targets shoulders.</div></div></div>
+      <div class="ex-row"><div class="ex-n">1</div><div><div class="ex-name">Push-ups (Incline on Table if needed)</div><div class="ex-sets">3 × 8–12 reps. Hands on table, feet on ground. Week 1–2: Table. Week 3–4: Lower surface. Week 5+: Try floor.</div></div></div>
+      <div class="ex-row"><div class="ex-n">2</div><div><div class="ex-name">Tricep Dips (on Chair or Bench)</div><div class="ex-sets">3 × 10–12 reps. Lower to 90° elbow bend.</div></div></div>
+      <div class="ex-row"><div class="ex-n">3</div><div><div class="ex-name">Wall or Incline Push-ups (Progress to Floor)</div><div class="ex-sets">3 × 8–12 reps. Week 1–2: Hands on wall. Week 3–4: Hands on table. Week 5+: Try floor push-ups if ready.</div></div></div>
       <div class="ex-row"><div class="ex-n">4</div><div><div class="ex-name">Superman Hold</div><div class="ex-sets">3 × 15–20 sec. Lie face down, lift arms and legs simultaneously.</div></div></div>
       <div class="ex-row"><div class="ex-n">5</div><div><div class="ex-name">Reverse Snow Angels (on back)</div><div class="ex-sets">3 × 12 reps. Lie on back, arms overhead, drag on ground in arc motion.</div></div></div>
       <div class="ex-row core"><div class="ex-n">C1</div><div><div class="ex-name">Dead Bug</div><div class="ex-sets">3 × 12 reps. On back, opposite arm + leg lower together.</div></div></div>
       <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Mountain Climbers (slow)</div><div class="ex-sets">3 × 20 reps total. Plank position, bring knees to chest alternating.</div></div></div>
       <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Bird Dog (alternating arms + legs)</div><div class="ex-sets">3 × 10 reps each side. Quadruped position, extend opposite arm + leg.</div></div></div>
     </div>
-    <div class="cb" style="padding-top:8px"><strong>Push-up progression:</strong> Week 1–2: Incline (hands on table). Week 3–4: Incline but lower surface. Week 5+: Try floor push-ups. This is normal progression.</div>
   </div>
 
   <div class="div"></div>
 
-  <div class="slbl">Daily Activity · Walking & Steps</div>
   <div class="card">
-    <div class="ch dark"><div class="ct">10,000 Steps Daily Target</div></div>
-    <div class="cb">
-      Include walking to class, meals, around campus. On Tue/Thu (rest days from training), aim for a intentional 20–30 min walk for stress relief and digestion. Walking is medicine for PCOS — low cortisol impact, improves insulin sensitivity, great for mental health.
-      <div class="nt ok">On workout days (Mon/Wed/Fri), you'll naturally hit 6,000–7,000 steps. Tue/Thu walking adds another 3,000–5,000. Total = 10,000 easily.</div>
-    </div>
+    <div class="ch teal"><div class="ct">Daily Activity · Walking & Steps</div></div>
+    <div class="cb">Aim for 10,000 steps daily. This includes walking to class, meals, around campus. On Tue/Thu (rest days), do a intentional 20–30 min walk. Walking is medicine for PCOS — low cortisol impact, improves insulin sensitivity.</div>
   </div>
-
-  <div class="div"></div>
 
   <div class="card">
     <div class="ch teal"><div class="ct">Never Train Fasted</div></div>
-    <div class="cb">
-      Have a banana or 1 idli + curd 30–45 min before any workout. Your blood sugar is sensitive; fasted training can make you dizzy and triggers stress hormones. Small pre-workout meal is mandatory.
-    </div>
+    <div class="cb">Have a banana or 1 idli + curd 30–45 min before any workout. Your blood sugar is sensitive; fasted training triggers stress hormones. Small pre-workout meal is mandatory.</div>
   </div>
 
 </div>
@@ -583,19 +537,19 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="notes" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Coach Notes</div>
-  <div class="ph-title">Internal observations<br>and protocol.</div>
+  <div class="ph-title">Internal observations.</div>
 </div>
 <div class="cx">
 
   <div class="notes-content active">
 
     <div class="note-section">
-      <div class="note-title">🚨 CRITICAL PRIORITIES — DO NOT SKIP</div>
+      <div class="note-title">🚨 Critical Priorities</div>
       <ul class="note-list">
-        <li><strong>Sleep <5 hrs is the crisis.</strong> PCOS + high cortisol (from desk job 10+ hrs) + poor sleep = insulin resistance that no diet fixes. First conversation: sleep hygiene, bedtime routine, phone off by 10 PM. This is not negotiable.</li>
-        <li><strong>Low appetite is a red flag.</strong> Could be stress, could be cortisol dysregulation. Monitor closely. Encourage her to eat small frequent meals even if not hungry — skipping meals worsens PCOS. Check in on this weekly.</li>
-        <li><strong>Meal timing > calories.</strong> PCOS responds to predictability. 3 meals at fixed times is the primary intervention. Calorie counting is secondary. If she asks about macros, redirect to "just eat one of the 5 options consistently."</li>
-        <li><strong>Hydration is medicine for PCOS.</strong> Current 1–2L is dangerously low. PCOS = water retention + bloating. 3L daily directly helps. Make this a habit stacking opportunity: drink 750ml with each meal.</li>
+        <li><strong>Sleep <5 hrs is the crisis.</strong> PCOS + high cortisol + poor sleep = insulin resistance that diet alone won't fix. First conversation: sleep hygiene, bedtime routine, phone off by 10 PM.</li>
+        <li><strong>Low appetite is a red flag.</strong> Could be stress, cortisol dysregulation, or thyroid. Monitor closely. Encourage small frequent meals even if not hungry.</li>
+        <li><strong>Meal timing > calories.</strong> PCOS responds to predictability. 3 meals at fixed times is primary. Calorie counting is secondary.</li>
+        <li><strong>Hydration is medicine.</strong> Current 1–2L is dangerously low. 3L daily directly helps PCOS. Make this a habit stacking: 750ml with each meal.</li>
       </ul>
     </div>
 
@@ -603,43 +557,43 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="note-title">👤 Client Profile</div>
       <ul class="note-list">
         <li><strong>Age:</strong> 21, endomorph, PCOS confirmed.</li>
-        <li><strong>Eating:</strong> PG food only. No personal cooking. South Indian default (ideal for PCOS if low GI chosen).</li>
-        <li><strong>Appetite:</strong> Low, explicitly stated. Do NOT push her to eat more. Build habits with PORTION consistency, not volume.</li>
-        <li><strong>Uric acid history:</strong> Limit eggs to 1–2 whites max 3–4× per week. Monitor this — if she reports symptoms, dial back eggs further.</li>
-        <li><strong>Budget:</strong> ₹3–5k/month. This is tight but workable. Emphasize dal + curd + seasonal veg as protein base.</li>
-        <li><strong>Desk job 10+ hrs:</strong> Sedentary lifestyle. Add movement but NOT intense. Stress levels high. Yoga > HIIT for her right now.</li>
+        <li><strong>Eating:</strong> PG food only. No personal cooking. Lives in Kolkata accommodation.</li>
+        <li><strong>Appetite:</strong> Low. Don't push volume. Build habits with portion consistency, not size.</li>
+        <li><strong>Uric acid history:</strong> Limit eggs to 1–2 whites max 3–4× per week. Monitor if symptoms return.</li>
+        <li><strong>Budget:</strong> ₹3–5k/month. Tight but workable with dal + curd + seasonal veg as protein base.</li>
+        <li><strong>Desk job 10+ hrs:</strong> Sedentary. Add movement gently. Yoga/walks > HIIT for her stress profile.</li>
       </ul>
     </div>
 
     <div class="note-section">
-      <div class="note-title">📋 Intake Form Red Flags & Actions</div>
+      <div class="note-title">📋 Intake Form Red Flags</div>
       <ul class="note-list">
-        <li><strong>No blood work done.</strong> Recommend basic panel at 3-month mark (fasting glucose, insulin, TSH, prolactin to rule out other hormonal drivers).</li>
-        <li><strong>Caffeine 2–3 cups/day:</strong> Chai or coffee? If chai, there's sugar + milk + tannins (blocks iron). Gently suggest reducing to 1 cup black coffee/green tea. Replace second/third cup with water.</li>
-        <li><strong>Completely sedentary currently:</strong> Don't shock system with intense training. Yoga + walking is right starting point. Progressive overload in strength at home in 4–6 weeks.</li>
-        <li><strong>Sleep <5 hrs:</strong> This is THE issue. Every coaching message should reinforce sleep > everything. If she loses 0 kg but sleeps 7 hrs consistently, that's a WIN month one.</li>
+        <li><strong>No blood work done.</strong> Recommend basic panel at 3-month mark (fasting glucose, insulin, TSH, prolactin).</li>
+        <li><strong>Caffeine 2–3 cups/day:</strong> Likely chai with sugar + milk + tannins (blocks iron). Gently suggest reducing to 1 black coffee/green tea.</li>
+        <li><strong>Completely sedentary currently:</strong> Don't shock system. Bodyweight + walks = right start. Progressive overload in strength by week 4–6.</li>
+        <li><strong>Sleep <5 hrs:</strong> This is THE issue. Every coaching message should reinforce sleep > everything. Zero kg loss but 7 hrs sleep = WIN month one.</li>
       </ul>
     </div>
 
     <div class="note-section">
       <div class="note-title">💬 Communication & Tone</div>
       <ul class="note-list">
-        <li><strong>WhatsApp check-ins (weekly):</strong> Ask about sleep first, meals second, movement third. Example: "Hey! How was sleep this week? Any nights hit 7 hrs?" → "What was your favorite meal this week?" → "Did you get the walks/yoga in?"</li>
+        <li><strong>WhatsApp check-ins (weekly):</strong> Ask about sleep first, meals second, movement third. Sleep > diet > exercise for priority.</li>
         <li><strong>Normalize low appetite:</strong> "Your body is healing. Eat slowly, eat what you can. Forcing food is worse than eating less."</li>
         <li><strong>PCOS messaging:</strong> "PCOS loves routine and consistency, not perfection. One imperfect meal won't break it. Missing 3 days of sleep will."</li>
         <li><strong>Budget positivity:</strong> "Dal + curd + veg is the cheapest, most powerful PCOS medicine there is. You're already set up to win."</li>
-        <li><strong>Don't shame the PG food:</strong> Work WITH what she has. Sambar is a miracle food for PCOS (protein, fiber, low GI). Own it.</li>
+        <li><strong>Validate cycling:</strong> She loves cycling more than walking. Encourage this — 30+ min cycling = proper cardio session. Use her passion.</li>
       </ul>
     </div>
 
     <div class="note-section">
       <div class="note-title">🔄 Progression Timeline</div>
       <ul class="note-list">
-        <li><strong>Week 1–2:</strong> Establish 3 meals at fixed times + 3L water daily + 7 hrs sleep. Ignore the scale. Build the habit foundation.</li>
-        <li><strong>Week 3–4:</strong> Add yoga 2×/week + 1 walk. Still no intense training. Sleep & meal consistency should be autopilot now.</li>
-        <li><strong>Week 5–6:</strong> Add home strength training (dumbbells). Increase walk frequency. Check energy levels, sleep quality, appetite.</li>
-        <li><strong>Week 7–8:</strong> Check-in call. Ask about menstrual cycle, acne, energy, mood. These PCOS markers often improve before scale weight (water retention masks loss). Review blood work consideration for month 3.</li>
-        <li><strong>Month 3:</strong> Blood test (fasting glucose, insulin, TSH, hormones). Scale should show 2–3 kg loss if sleep/consistency held. More importantly, PCOS symptom improvement (clearer skin, lighter periods, better sleep, more energy).</li>
+        <li><strong>Week 1–2:</strong> Establish 3 meals at fixed times + 3L water + 7 hrs sleep. Ignore scale. Build habit foundation.</li>
+        <li><strong>Week 3–4:</strong> Add bodyweight workouts 2×/week (Mon/Wed). 1× cycling/walk. Sleep consistency should be automatic.</li>
+        <li><strong>Week 5–6:</strong> Add second bodyweight session (Fri). Increase walk/cycling frequency. Check energy levels, sleep quality.</li>
+        <li><strong>Week 7–8:</strong> Check-in call. Ask about menstrual cycle, acne, energy, mood. PCOS symptoms often improve before scale weight (water retention masks loss).</li>
+        <li><strong>Month 3:</strong> Blood test (fasting glucose, insulin, TSH). Scale should show 2–3 kg loss if consistency held. More importantly: PCOS symptom improvement.</li>
       </ul>
     </div>
 
@@ -647,24 +601,12 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="note-title">⚠️ Watch For</div>
       <ul class="note-list">
         <li><strong>Missed meals or skipping breakfast:</strong> Red flag for relapse into 2-meal pattern. Re-anchor immediately.</li>
-        <li><strong>No reported sleep improvement by week 3:</strong> She may need help with sleep environment (phone off, dark room, no caffeine after 2 PM). Offer specific sleep hygiene tips.</li>
-        <li><strong>Reports of increased bloating/water retention:</strong> PCOS common in first 4–6 weeks due to hormonal rebalancing. Reassure her — this resolves as body stabilizes.</li>
-        <li><strong>Uric acid symptoms (joint pain, swelling):</strong> Dial back eggs completely, increase water, monitor. May need her to see doctor.</li>
-        <li><strong>Appetite completely disappears:</strong> This could be thyroid, could be anxiety, could be depression. Recommend she see a doctor. Don't diagnose.</li>
+        <li><strong>No sleep improvement by week 3:</strong> She may need help with sleep environment (dark room, no caffeine after 2 PM, cool temp).</li>
+        <li><strong>Bloating/water retention increases:</strong> PCOS common in first 4–6 weeks due to hormonal rebalancing. Reassure her — this resolves as body stabilizes.</li>
+        <li><strong>Uric acid symptoms return:</strong> Dial back eggs completely, increase water, monitor. May need doctor visit.</li>
+        <li><strong>Appetite completely disappears:</strong> Could be thyroid, anxiety, or depression. Recommend she see a doctor. Don't diagnose.</li>
       </ul>
     </div>
-
-    <div class="note-section">
-      <div class="note-title">✅ Success Metrics (First 3 Months)</div>
-      <ul class="note-list">
-        <li><strong>Primary:</strong> 7 hours sleep consistently by week 4. Non-negotiable.</li>
-        <li><strong>Secondary:</strong> 3 meals at fixed times become automatic by week 3. No more "forgot to eat."</li>
-        <li><strong>Tertiary:</strong> 5 days/week movement (yoga + walk + strength) established by week 6.</li>
-        <li><strong>Bonus:</strong> Scale: 2–3 kg loss by month 3 (slow is sustainable with PCOS). More likely: clearer skin, lighter periods, better mood, more energy by week 8. These are PCOS wins.</li>
-      </ul>
-    </div>
-
-
 
   </div>
 
@@ -674,7 +616,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
   <div class="footn">Archita Das</div>
   PCOS Fat Loss · Energy Restoration · Adventure-Ready<br>
   Beginner Plan — January 2026 · Review Week 8 + Blood Test Month 3<br>
-  Female · 21 yrs · 86 kg · 163 cm · South Indian PG food<br><br>
+  Female · 21 yrs · 86 kg · 163 cm · PG meals · Bodyweight training<br><br>
   <span style="font-size:11px;color:rgba(255,255,255,0.18)">This plan is for lifestyle and fitness purposes. PCOS is a medical condition. Please consult your gynecologist regarding hormonal management and consider blood work before starting any new fitness program.</span>
 </div>
 
